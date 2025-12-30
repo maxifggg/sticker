@@ -1,0 +1,22 @@
+[
+    {"category":"opendiscord:last-version","key":"opendiscord:version","value":"v4.1.1"},
+    {"category":"opendiscord:last-version","key":"opendiscord:api","value":"v1.0.0"},
+    {"category":"opendiscord:last-version","key":"opendiscord:transcripts","value":"v2.1.0"},
+    {"category":"opendiscord:last-version","key":"opendiscord:livestatus","value":"v2.0.0"},
+    {"category":"opendiscord:last-version","key":"opendiscord:last-version","value":"v4.1.1"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454781520815456301","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454783822892765320","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454785434256277692","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454785791900516536","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454787366865604692","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454787513435553832","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454787820534108264","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454788720627683399","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454791737452134420","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454792506754597081","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454792910196445308","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454794901308047524","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1454017290952511500_1454797018915541085","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1455441724871541011_1455445847205613610","value":"example-embed"},
+    {"category":"opendiscord:panel-message","key":"1455441724871541011_1455447015046516801","value":"bienvenida-es"}
+]

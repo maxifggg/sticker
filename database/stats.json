@@ -1,0 +1,13 @@
+[
+    {"category":"opendiscord:global_opendiscord:tickets-created","key":"GLOBAL","value":12},
+    {"category":"opendiscord:user_opendiscord:tickets-created","key":"1446195114761257111","value":8},
+    {"category":"opendiscord:user_opendiscord:tickets-created","key":"739671332672897097","value":4},
+    {"category":"opendiscord:global_opendiscord:tickets-claimed","key":"GLOBAL","value":5},
+    {"category":"opendiscord:user_opendiscord:tickets-claimed","key":"739671332672897097","value":1},
+    {"category":"opendiscord:global_opendiscord:tickets-closed","key":"GLOBAL","value":1},
+    {"category":"opendiscord:user_opendiscord:tickets-closed","key":"1446195114761257111","value":1},
+    {"category":"opendiscord:global_opendiscord:tickets-deleted","key":"GLOBAL","value":3},
+    {"category":"opendiscord:user_opendiscord:tickets-deleted","key":"739671332672897097","value":2},
+    {"category":"opendiscord:user_opendiscord:tickets-claimed","key":"1446195114761257111","value":4},
+    {"category":"opendiscord:user_opendiscord:tickets-deleted","key":"1446195114761257111","value":1}
+]

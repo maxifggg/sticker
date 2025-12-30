@@ -1,0 +1,67 @@
+[
+    {
+        "id":"example-question-1",
+        "name":"Producto que vas a comprar",
+        "type":"short",
+        
+        "required":true,
+        "placeholder":"Escribe aqui!",
+        "length":{
+            "enabled":false,
+            "min":0,
+            "max":1000
+        }
+    },
+    {
+        "id":"example-question-2",
+        "name":"Duracion y metodo de pago",
+        "type":"paragraph",
+        
+        "required":false,
+        "placeholder":"Escribe aqui!",
+        "length":{
+            "enabled":false,
+            "min":0,
+            "max":1000
+        }
+    },
+    {
+        "id":"reset-razon",
+        "name":"Razón del reset",
+        "type":"paragraph",
+        
+        "required":true,
+        "placeholder":"Describe la razón del reset",
+        "length":{
+            "enabled":false,
+            "min":0,
+            "max":1000
+        }
+    },
+    {
+        "id":"reset-key",
+        "name":"Key del producto",
+        "type":"short",
+        
+        "required":true,
+        "placeholder":"Pega tu key aquí",
+        "length":{
+            "enabled":false,
+            "min":0,
+            "max":1000
+        }
+    },
+    {
+        "id":"soporte-problema",
+        "name":"Describe tu problema",
+        "type":"paragraph",
+        
+        "required":true,
+        "placeholder":"Escribe tu problema con detalles",
+        "length":{
+            "enabled":false,
+            "min":0,
+            "max":1000
+        }
+    }
+]

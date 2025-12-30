@@ -1,0 +1,79 @@
+[
+    {
+        "id":"example-embed",
+        "name":"Example Embed",
+        "dropdown":false,
+        "options":["compra-ticket","reset-hwid-ticket","soporte-ticket"],
+
+        "text":"",
+        "embed":{
+            "enabled":true,
+            "title":"Tickets:",
+            "description":"Crea un ticket haciendo clic en el boton Ticket",
+
+            "customColor":"#f8ab00",
+            "url":"",
+
+            "image":"https://cdn.discordapp.com/attachments/1454017290952511500/1454793699253944363/24412.png?ex=695261b6&is=69511036&hm=8bc5acf92edc682dc4f7a1ea6732814877f3008a11c1f8a533c73029fc87d3fd&",
+            "thumbnail":"https://cdn.discordapp.com/attachments/1454017290952511500/1454793699253944363/24412.png?ex=695261b6&is=69511036&hm=8bc5acf92edc682dc4f7a1ea6732814877f3008a11c1f8a533c73029fc87d3fd&",
+
+            "footer":"discord.gg/365shop",
+            "fields":[
+                {"name":"field name","value":"field value","inline":false}
+            ],
+            "timestamp":false
+        },
+        "settings":{
+            "dropdownPlaceholder":"¡Crea un ticket!",
+
+            "enableMaxTicketsWarningInText":false,
+            "enableMaxTicketsWarningInEmbed":true,
+
+            "describeOptionsLayout":"normal",
+            "describeOptionsCustomTitle":"Opciones disponibles",
+            "describeOptionsInText":false,
+            "describeOptionsInEmbedFields":true,
+            "describeOptionsInEmbedDescription":false
+        }
+    },
+    {
+        "id":"bienvenida-es",
+        "name":"Bienvenido al Sistema",
+        "dropdown":false,
+        "options":["compra-ticket","reset-hwid-ticket","soporte-ticket"],
+
+        "text":"",
+        "embed":{
+            "enabled":true,
+            "title":"Bienvenido al Sistema de tickets!",
+            "description":"Crea un ticket haciendo clic en el boton Ticket",
+
+            "customColor":"#f8ab00",
+            "url":"",
+
+            "image":"https://cdn.discordapp.com/attachments/1454017290952511500/1454793699253944363/24412.png?ex=695261b6&is=69511036&hm=8bc5acf92edc682dc4f7a1ea6732814877f3008a11c1f8a533c73029fc87d3fd&",
+            "thumbnail":"https://cdn.discordapp.com/attachments/1454017290952511500/1454793699253944363/24412.png?ex=695261b6&is=69511036&hm=8bc5acf92edc682dc4f7a1ea6732814877f3008a11c1f8a533c73029fc87d3fd&",
+
+            "footer":"discord.gg/365shop",
+            "fields":[
+                {"name":"¡Atención!","value":"¡Solo puedes crear 3 ticket(s) al mismo tiempo!","inline":false},
+                {"name":"🛒 Compra","value":"¡Crea este ticket si quieres comprar!","inline":false},
+                {"name":"🔁 Reset HWID","value":"Solicita un reseteo de HWID.","inline":false},
+                {"name":"🛠️ Soporte","value":"Obtén ayuda de soporte.","inline":false}
+            ],
+            "timestamp":false
+        },
+        "settings":{
+            "dropdownPlaceholder":"¡Crea un ticket!",
+
+            "enableMaxTicketsWarningInText":false,
+            "enableMaxTicketsWarningInEmbed":true,
+
+            "describeOptionsLayout":"normal",
+            "describeOptionsCustomTitle":"Opciones disponibles",
+            "describeOptionsInText":false,
+            "describeOptionsInEmbedFields":false,
+            "describeOptionsInEmbedDescription":false
+        }
+    }
+]

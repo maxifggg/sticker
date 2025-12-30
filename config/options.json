@@ -1,0 +1,314 @@
+[
+    {
+        "id":"compra-ticket",
+        "name":"Compra",
+        "description":"¡Crea este ticket si quieres comprar!",
+        "type":"ticket",
+
+        "button":{
+            "emoji":"🛒",
+            "label":"Compra",
+            "color":"green"
+        },
+
+        "ticketAdmins":["123456789012345678"],
+        "readonlyAdmins":["123456789012345678"],
+        "allowCreationByBlacklistedUsers":false,
+        "questions":["example-question-1","example-question-2"],
+
+        "channel":{
+            "prefix":"compra-",
+            "suffix":"user-name",
+            "category":"123456789012345678",
+            "closedCategory":"123456789012345678",
+            "backupCategory":"123456789012345678",
+            "claimedCategory":[
+                {"user":"123456789012345678","category":"123456789012345678"}
+            ],
+            "topic":"Tema del canal del ticket (visible para todos)"
+        },
+        
+        "dmMessage":{
+            "enabled":false,
+            "text":"Thank you for creating a ticket in our server! (or leave empty)",
+            "embed":{
+                "enabled":false,
+                "title":"Embed Title! (or leave empty)",
+                "description":"Description (or leave empty)",
+                "customColor":"#f8ab00",
+
+                "image":"https://via.placeholder.com/600x400.png",
+                "thumbnail":"https://via.placeholder.com/128.png",
+                "fields":[
+                    {"name":"field name","value":"field value","inline":false}
+                ],
+                "timestamp":false
+            }
+        },
+        "ticketMessage":{
+            "enabled":true,
+            "text":"",
+            "embed":{
+                "enabled":true,
+                "title":"Ticket de Compra",
+                "description":"¡Gracias por crear un ticket de 'Compra'!\nNuestro equipo te ayudará lo antes posible.",
+                "customColor":"#f8ab00",
+
+                "image":"https://via.placeholder.com/600x400.png",
+                "thumbnail":"https://via.placeholder.com/128.png",
+                "fields":[
+                    {"name":"field name","value":"field value","inline":false}
+                ],
+                "timestamp":false
+            },
+            "ping":{
+                "@here":true,
+                "@everyone":false,
+                "custom":["123456789012345678"]
+            }
+        },
+        "autoclose":{
+            "enableInactiveHours":false,
+            "inactiveHours":24,
+            "enableUserLeave":false,
+            "disableOnClaim":false
+        },
+        "autodelete":{
+            "enableInactiveDays":false,
+            "inactiveDays":7,
+            "enableUserLeave":false,
+            "disableOnClaim":false
+        },
+        "cooldown":{
+            "enabled":false,
+            "cooldownMinutes":10
+        },
+        "limits":{
+            "enabled":true,
+            "globalMaximum":20,
+            "userMaximum":3
+        },
+        "slowMode":{
+            "enabled":false,
+            "slowModeSeconds":20
+        }
+    },
+    {
+        "id":"reset-hwid-ticket",
+        "name":"Reset HWID",
+        "description":"Solicita un reseteo de HWID.",
+        "type":"ticket",
+
+        "button":{
+            "emoji":"🔁",
+            "label":"Reset hwid",
+            "color":"blue"
+        },
+
+        "ticketAdmins":["123456789012345678"],
+        "readonlyAdmins":["123456789012345678"],
+        "allowCreationByBlacklistedUsers":false,
+        "questions":["reset-razon","reset-key"],
+
+        "channel":{
+            "prefix":"reset-hwid-",
+            "suffix":"user-name",
+            "category":"123456789012345678",
+            "closedCategory":"123456789012345678",
+            "backupCategory":"123456789012345678",
+            "claimedCategory":[
+                {"user":"123456789012345678","category":"123456789012345678"}
+            ],
+            "topic":"Ticket para resetear HWID."
+        },
+        
+        "dmMessage":{
+            "enabled":false,
+            "text":"Thank you for creating a ticket in our server! (or leave empty)",
+            "embed":{
+                "enabled":false,
+                "title":"Embed Title! (or leave empty)",
+                "description":"Description (or leave empty)",
+                "customColor":"#f8ab00",
+
+                "image":"https://via.placeholder.com/600x400.png",
+                "thumbnail":"https://via.placeholder.com/128.png",
+                "fields":[
+                    {"name":"field name","value":"field value","inline":false}
+                ],
+                "timestamp":false
+            }
+        },
+        "ticketMessage":{
+            "enabled":true,
+            "text":"",
+            "embed":{
+                "enabled":true,
+                "title":"Ticket de Reset HWID",
+                "description":"¡Gracias por crear un ticket de 'Reset HWID'!\nNuestro equipo te ayudará lo antes posible.",
+                "customColor":"#f8ab00",
+
+                "image":"https://via.placeholder.com/600x400.png",
+                "thumbnail":"https://via.placeholder.com/128.png",
+                "fields":[
+                    {"name":"field name","value":"field value","inline":false}
+                ],
+                "timestamp":false
+            },
+            "ping":{
+                "@here":true,
+                "@everyone":false,
+                "custom":["123456789012345678"]
+            }
+        },
+        "autoclose":{
+            "enableInactiveHours":false,
+            "inactiveHours":24,
+            "enableUserLeave":false,
+            "disableOnClaim":false
+        },
+        "autodelete":{
+            "enableInactiveDays":false,
+            "inactiveDays":7,
+            "enableUserLeave":false,
+            "disableOnClaim":false
+        },
+        "cooldown":{
+            "enabled":false,
+            "cooldownMinutes":10
+        },
+        "limits":{
+            "enabled":true,
+            "globalMaximum":20,
+            "userMaximum":3
+        },
+        "slowMode":{
+            "enabled":false,
+            "slowModeSeconds":20
+        }
+    },
+    {
+        "id":"soporte-ticket",
+        "name":"Soporte",
+        "description":"Obtén ayuda de soporte.",
+        "type":"ticket",
+
+        "button":{
+            "emoji":"🛠️",
+            "label":"Soporte",
+            "color":"gray"
+        },
+
+        "ticketAdmins":["123456789012345678"],
+        "readonlyAdmins":["123456789012345678"],
+        "allowCreationByBlacklistedUsers":false,
+        "questions":["soporte-problema"],
+
+        "channel":{
+            "prefix":"soporte-",
+            "suffix":"user-name",
+            "category":"123456789012345678",
+            "closedCategory":"123456789012345678",
+            "backupCategory":"123456789012345678",
+            "claimedCategory":[
+                {"user":"123456789012345678","category":"123456789012345678"}
+            ],
+            "topic":"Ticket para soporte."
+        },
+        
+        "dmMessage":{
+            "enabled":false,
+            "text":"Thank you for creating a ticket in our server! (or leave empty)",
+            "embed":{
+                "enabled":false,
+                "title":"Embed Title! (or leave empty)",
+                "description":"Description (or leave empty)",
+                "customColor":"#f8ab00",
+
+                "image":"https://via.placeholder.com/600x400.png",
+                "thumbnail":"https://via.placeholder.com/128.png",
+                "fields":[
+                    {"name":"field name","value":"field value","inline":false}
+                ],
+                "timestamp":false
+            }
+        },
+        "ticketMessage":{
+            "enabled":true,
+            "text":"",
+            "embed":{
+                "enabled":true,
+                "title":"Ticket de Soporte",
+                "description":"¡Gracias por crear un ticket de 'Soporte'!\nNuestro equipo te ayudará lo antes posible.",
+                "customColor":"#f8ab00",
+
+                "image":"https://via.placeholder.com/600x400.png",
+                "thumbnail":"https://via.placeholder.com/128.png",
+                "fields":[
+                    {"name":"field name","value":"field value","inline":false}
+                ],
+                "timestamp":false
+            },
+            "ping":{
+                "@here":true,
+                "@everyone":false,
+                "custom":["123456789012345678"]
+            }
+        },
+        "autoclose":{
+            "enableInactiveHours":false,
+            "inactiveHours":24,
+            "enableUserLeave":false,
+            "disableOnClaim":false
+        },
+        "autodelete":{
+            "enableInactiveDays":false,
+            "inactiveDays":7,
+            "enableUserLeave":false,
+            "disableOnClaim":false
+        },
+        "cooldown":{
+            "enabled":false,
+            "cooldownMinutes":10
+        },
+        "limits":{
+            "enabled":true,
+            "globalMaximum":20,
+            "userMaximum":3
+        },
+        "slowMode":{
+            "enabled":false,
+            "slowModeSeconds":20
+        }
+    },
+    {
+        "id":"example-website",
+        "name":"Sitio web",
+        "description":"Visita nuestro sitio web.",
+        "type":"website",
+
+        "button":{
+            "emoji":"😃",
+            "label":"Visita nuestro sitio"
+        },
+
+        "url":"https://static1.e621.net/data/sample/f8/29/f829c2b5c7d09045c541db7add2f5f88.jpg"
+    },
+    {
+        "id":"example-role",
+        "name":"Avisos",
+        "description":"Haz clic para recibir avisos de actualizaciones.",
+        "type":"role",
+
+        "button":{
+            "emoji":"📢",
+            "label":"Avisos",
+            "color":"gray"
+        },
+
+        "roles":["123456789012345678"],
+        "mode":"add&remove",
+        "removeRolesOnAdd":["123456789012345678"],
+        "addOnMemberJoin":false
+    }
+]
